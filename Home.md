@@ -1,7 +1,6 @@
 # Final Project MASA QA
 
-## Software under testing (SUT):Link to MindMAp
-
+## Software under testing (SUT):[MindMap](https://masaqacourse.slack.com/files/U0428D5FVHB/F04EL888GDD/scheme.png)
 ## The list of priority functions and components that are involved in the work:
 «Обзор»:
 
