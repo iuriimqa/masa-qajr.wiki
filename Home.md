@@ -92,7 +92,7 @@
 
 * Logout
 
-## Determining the required types of testing:
+## Determining the required types of testing:Functional, E2E.
 
 ## Test Checklist Examples:
 
