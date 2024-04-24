@@ -2,7 +2,7 @@
 
 ## Software under testing (SUT):[MindMap](https://drive.google.com/file/d/13WLXOHUvKMD4sH5C_bf2fEtBmyDRZTB-/view?usp=sharing)
 ## The list of priority functions and components that are involved in the work:
-«Обзор»:
+«Main»:
 
 * Displaying the total balance
 * Displaying the balance of accounts, credits and deposits separately
@@ -13,7 +13,7 @@
 * Display 2 personalized offers
 * Displaying and adding events to the client calendar
 
-«Счета»:
+«Accounts»:
 
 * Go to view the details of the selected active account 
 * Obtaining an approved credit
@@ -21,12 +21,12 @@
 * Opening a new account
 * Set the selected account as the main
 
-«Выписка»:
+«Statement»:
 
 * Download a statement for the selected period on the selected accounts on the website/pdf/exel
 * View details of transactions for the selected period
 
-«Платежи и переводы»:
+«Payments»:
 
 * Smart translation window module(Checking by card number, name , INN, comments)
 * Switching to different types of transfers
