@@ -96,4 +96,4 @@
 
 ## Test Checklist Examples:
 
-## Defects Examples:
+## Defects Examples:https://github.com/iuriimqa/masa-qajr/wiki/Examples-deffects
